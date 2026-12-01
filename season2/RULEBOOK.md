@@ -55,6 +55,6 @@ QQQ is shown as a yardstick. Verdict on Fri Apr 2 2027. A pass moves the account
 
 ## Files
 
-- `engine.py`: the ranking and target arithmetic. No network access. It has a self-test in the project history.
+- `engine.py`: the ranking and target arithmetic. No network access. Checked by `test_engine.py` (`python3 season2/test_engine.py`).
 - `universe.json`: the 62 stocks and the theme names.
 - `LOG.md`: weekly results.
