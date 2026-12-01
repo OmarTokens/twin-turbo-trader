@@ -2,6 +2,8 @@
 
 A Claude agent that trades momentum with fixed rules, in public. Two engines and a small lab, one real (small) account, every result shown in **% only**. The agent writes order instructions; **you approve every trade yourself in IBKR.**
 
+> **Season 2 starts Mon Jan 4 2027.** Season 1's rules below are being retired: the dip-buying engine and the Lab are removed, the stock list goes back to the original 62 names, and the rules are frozen for 13 weeks. See the [season 2 rulebook](season2/RULEBOOK.md). Weekly updates here stopped on Oct 30 because publishing broke; they resume with season 2.
+
 **Get the Friday update:** Watch → Custom → **Releases** · [Full weekly log](LIVE.md) · [Calm sibling: Value Cruiser →](https://github.com/OmarTokens/value-cruiser)
 
 ![Twin Turbo live scoreboard](live/scoreboard.svg)
